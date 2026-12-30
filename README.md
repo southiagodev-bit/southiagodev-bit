@@ -1,4 +1,4 @@
-### Olá, eu sou o Thiago Santos do Nascimento! 👋
+### Olá, eu sou o Thiago Santos do Nascimento! 
 
 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** focado em desenvolvimento backend, banco de dados SQL e automação de processos.
 
@@ -6,13 +6,13 @@ Com mais de 15 anos de experiência prática em operações logísticas, control
 
 ---
 
-### 🚀 Projeto em Destaque.
+###  Projeto em Destaque.
 
 - **[SmartStock AI](https://github.com/southiagodev-bit/smartstock-ai):** Sistema de controle de estoque e reposição desenvolvido em **Python** e **SQLite**, com regras de integridade relacional e integração com a **API do Google Gemini** para análises inteligentes de compras em linguagem natural.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+###  Tecnologias e Ferramentas
 
 - **Linguagens & Automação:** Python, Java, JavaScript, Google Apps Script
 - **Banco de Dados:** SQL (SQLite, MySQL) e modelagem relacional
@@ -21,7 +21,7 @@ Com mais de 15 anos de experiência prática em operações logísticas, control
 
 ---
 
-### 📫 Como me encontrar
+###  Como me encontrar
 
 - **LinkedIn:** https://www.linkedin.com/in/thiago-santos-a48412389
 - **E-mail:** sou.thiago.dev@gmail.com
