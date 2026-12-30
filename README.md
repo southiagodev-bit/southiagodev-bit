@@ -23,5 +23,5 @@ Com mais de 15 anos de experiência prática em operações logísticas, control
 
 ###  Como me encontrar
 
-- **LinkedIn:** https://www.linkedin.com/in/thiago-santos-a48412389
+- **LinkedIn:** https://www.linkedin.com/in/southiagosantos-dev
 - **E-mail:** sou.thiago.dev@gmail.com
